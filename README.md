@@ -18,7 +18,13 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--or--later-663399" alt="AGPL-3.0-or-later"></a>
 </p>
 
-Truecell is a local-first React and FastAPI application . It profiles every page, routes native text and scans through evidence-based extraction strategies, reconstructs difficult tables, checks structural and numeric relationships, and exports reviewable spreadsheet data. Every non-empty cell is accounted for as source-located or explicitly unlocated with a reason.
+Truecell is a local-first React and FastAPI application. It profiles every page, routes native text and scans through evidence-based extraction strategies, reconstructs difficult tables, checks structural and numeric relationships, and exports reviewable spreadsheet data. Every non-empty cell is accounted for as source-located or explicitly unlocated with a reason.
+
+## [Engineering Deep Dive →](ENGINEERING_DEEP_DIVE.md)
+
+Inside Truecell: from documents to reviewed spreadsheets.
+Design decisions, extraction and review boundaries, failures and fixes, and
+recorded results behind the local document workflow.
 
 <p align="center">
   <a href="https://pranay207.github.io/Truecell/demo/"><strong>▶ Watch the Updated 3:53 Demo</strong></a><br>
@@ -290,5 +296,9 @@ python scripts/public_audit.py --fetch
 ## Project and license
 
 `truecell/` contains the extraction engine and FastAPI application, `frontend/` contains the React/TypeScript interface and production build, `eval/` generates and scores dummy documents, `samples/` contains PDFs and truth, `outputs/` contains converted workbooks, and `reports/` records measured evidence.
+
+The **[Engineering Deep Dive](ENGINEERING_DEEP_DIVE.md)** explains candidate
+selection, cell evidence, table reconstruction, validation, reviewed corrections
+and recovery, with links to the implementation and recorded verification.
 
 Project-specific code is licensed **AGPL-3.0-or-later**. Third-party libraries and models are credited in [THIRD_PARTY.md](THIRD_PARTY.md). No application source from the external fixture repository is included; all documents committed under `samples/` contain generated dummy data.
